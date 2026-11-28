@@ -113,10 +113,20 @@ section {
     border-radius: 6px;
     text-decoration: none;
     margin: 8px 8px 0 0;
+    transition: .3s;
 }
 
 .btn:hover {
     background: #0369a1;
+    transform: translateY(-2px);
+}
+
+.linkedin-btn {
+    background: #0a66c2;
+}
+
+.linkedin-btn:hover {
+    background: #004182;
 }
 
 .section-title {
@@ -256,11 +266,21 @@ footer {
             </p>
 
             <a href="#projects" class="btn">View Projects</a>
+
             <a href="#contact" class="btn">Contact Me</a>
+
+            <!-- LINKEDIN BUTTON -->
+
+            <a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn linkedin-btn">
+               LinkedIn Profile
+            </a>
+
         </div>
 
-        <!-- PROFILE IMAGE -->
-        <img src="./images/profile.Jpg"
+        <img src="./images/profile.jpg"
              alt="Rakesh Bone"
              class="profile-image">
 
@@ -501,44 +521,99 @@ footer {
 <!-- PROJECTS -->
 
 <section id="projects">
-<h2 class="section-title">Featured Projects</h2>
+<h2 class="section-title">Professional Projects</h2>
 
 <div class="card-container">
 
-<div class="card">
-<h3>Azure Data Engineering</h3>
-<p>
-End-to-end data integration using Azure Data Factory,
-ADLS Gen2, Synapse Analytics and Azure SQL Database.
-</p>
-<p>Technologies: ADF, ADLS, Synapse, SQL, Logic Apps.</p>
-</div>
+<!-- PROJECT 1 -->
 
 <div class="card">
-<h3>Snowflake Data Warehouse</h3>
+
+<h3>Project 1 – Azure Data Engineering & Snowflake</h3>
+
+<p><strong>Company:</strong> Tata Consultancy Services (TCS), Bangalore</p>
+<p><strong>Role:</strong> Snowflake Developer / Azure Data Engineer</p>
+<p><strong>Client:</strong> Lloyds Banking Group</p>
+
+<h4 style="color:#38bdf8; margin-top:18px;">Key Responsibilities</h4>
+
+<ul>
+<li>Designed scalable ETL/ELT pipelines using Azure Data Factory to automate data ingestion from multiple banking source systems.</li>
+<li>Built parameterized and metadata-driven ADF pipelines using Copy Data, Lookup, Get Metadata, ForEach and If Condition activities.</li>
+<li>Implemented batch and incremental loading strategies and Medallion Architecture (Bronze, Silver and Gold) using ADLS Gen2.</li>
+<li>Developed PySpark applications in Azure Databricks using Spark DataFrames and Spark SQL for data cleansing, joins, aggregations and business transformations.</li>
+<li>Worked with Delta Lake for incremental processing and data consistency.</li>
+<li>Developed Snowflake SQL queries, stored procedures and UDFs for banking data transformation.</li>
+<li>Configured Snowflake stages, file formats and Storage Integration with ADLS Gen2 and implemented COPY INTO.</li>
+<li>Implemented Snowflake Streams and Tasks for CDC and automated incremental data processing.</li>
+<li>Performed data quality checks, duplicate detection, schema validation and source-to-target reconciliation.</li>
+<li>Monitored ADF pipelines, performed root cause analysis and resolved production failures.</li>
+<li>Developed SSIS packages and SSRS parameterized and paginated reports.</li>
+</ul>
+
+<h4 style="color:#38bdf8; margin-top:18px;">Technical Stack</h4>
+
 <p>
-Data loading, transformation, Streams, Tasks,
-Stored Procedures and Slowly Changing Dimensions.
+Azure Data Factory, ADLS Gen2, Azure Databricks, Azure SQL Database,
+Azure Synapse Analytics, Snowflake, Snowpipe, Streams, Tasks,
+COPY INTO, Delta Lake, PySpark, Python, SQL, SSIS, SSRS,
+DBT, Power BI, Git, Azure DevOps.
 </p>
-<p>Technologies: Snowflake, SQL, DBT.</p>
+
+<h4 style="color:#38bdf8; margin-top:25px;">
+Denis Project – Unified Data Processing Architecture
+</h4>
+
+<img src="./images/denis_architecture.png"
+alt="Denis Project – Unified Data Processing Architecture"
+style="width:100%; height:auto; border-radius:10px; margin:15px 0;">
+
+<h4 style="color:#38bdf8; margin-top:20px;">
+2. Detailed Diagrammatic Architecture
+</h4>
+
+<img src="./images/detailed_architecture.png"
+alt="Detailed Diagrammatic Architecture"
+style="width:100%; height:auto; border-radius:10px; margin:15px 0;">
+
 </div>
 
-<div class="card">
-<h3>PySpark Data Processing</h3>
-<p>
-Data cleansing, joins, aggregations, window functions
-and distributed data processing.
-</p>
-<p>Technologies: Python, PySpark, Spark SQL.</p>
-</div>
+<!-- PROJECT 2 -->
 
 <div class="card">
-<h3>SQL Analytics</h3>
+
+<h3>Project 2 – Snowflake Data Engineering</h3>
+
+<p><strong>Company:</strong> Tata Consultancy Services (TCS), Bangalore</p>
+<p><strong>Role:</strong> Snowflake Developer</p>
+<p><strong>Client:</strong> Barclays</p>
+
+<h4 style="color:#38bdf8; margin-top:18px;">Key Responsibilities</h4>
+
+<ul>
+<li>Designed end-to-end ETL/ELT pipelines using Snowflake, SQL, DBT, Apache Airflow and AWS S3.</li>
+<li>Developed Oracle-to-Snowflake data migration pipelines using AWS S3, DBT and Apache Airflow.</li>
+<li>Built ingestion frameworks for Workday HR, Payroll, WFC, GRW and SAP PO source systems.</li>
+<li>Processed CSV, JSON, Parquet and XML files using Snowflake stages, file formats and COPY INTO.</li>
+<li>Developed complex SQL queries, views, stored procedures and DBT models across Staging, Integration and Data Mart layers.</li>
+<li>Implemented DBT tests, data validation, documentation and model dependencies.</li>
+<li>Automated workflow scheduling, monitoring, alerting and recovery using Apache Airflow DAGs, Python and Shell scripting.</li>
+<li>Implemented Snowflake security using RBAC, Secure Views, Dynamic Data Masking and Key Pair Authentication.</li>
+<li>Optimized Snowflake queries and virtual warehouse usage for performance and cost management.</li>
+<li>Handled production monitoring, incident management, root cause analysis and troubleshooting.</li>
+<li>Used Git, Jira and ServiceNow for version control, incident tracking and release management.</li>
+<li>Supported data governance using Collibra and Atlas and delivered datasets for Power BI reporting.</li>
+</ul>
+
+<h4 style="color:#38bdf8; margin-top:18px;">Technical Stack</h4>
+
 <p>
-Advanced SQL queries, CTEs, joins, subqueries,
-window functions and query optimization.
+Snowflake, SQL, DBT, Apache Airflow, Python, AWS S3,
+Streams, Tasks, Stages, File Formats, COPY INTO, RBAC,
+Secure Views, Dynamic Data Masking, Git, Bash/Shell Scripting,
+Collibra, Atlas, Jira, ServiceNow, Power BI.
 </p>
-<p>Technologies: SQL, T-SQL, MySQL.</p>
+
 </div>
 
 </div>
@@ -564,13 +639,23 @@ rakeshkb2520@gmail.com</a></p>
 Rajajinagar, Bangalore, Karnataka - 560010</p>
 
 <p><strong>LinkedIn:</strong>
-<a href="YOUR_LINKEDIN_URL" target="_blank">
-Add LinkedIn Profile</a></p>
+<a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
+target="_blank" rel="noopener noreferrer">
+Rakesh Bone – LinkedIn Profile
+</a></p>
 
 <p><strong>GitHub:</strong>
 <a href="https://github.com/Rakeshkb25/Data_Engineer_Portfolio"
-target="_blank">
-Data Engineer Portfolio</a></p>
+target="_blank" rel="noopener noreferrer">
+Data Engineer Portfolio
+</a></p>
+
+<a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
+target="_blank"
+rel="noopener noreferrer"
+class="btn linkedin-btn">
+Visit My LinkedIn Profile
+</a>
 
 </div>
 </section>
