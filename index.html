@@ -1,10 +1,10 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Rakesh Bone | Azure Data Engineer</title>
 
 <style>
@@ -18,19 +18,20 @@
 body {
     font-family: Arial, sans-serif;
     background: #0b1120;
-    color: #ffffff;
+    color: #fff;
     line-height: 1.7;
 }
 
 header {
     background: #111c30;
-    padding: 20px 8%;
+    padding: 18px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
     position: sticky;
     top: 0;
-    z-index: 10;
+    z-index: 100;
 }
 
 .logo {
@@ -39,10 +40,15 @@ header {
     font-weight: bold;
 }
 
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
     font-size: 14px;
 }
 
@@ -51,37 +57,59 @@ nav a:hover {
 }
 
 section {
-    padding: 75px 10%;
+    padding: 75px 9%;
 }
 
 .hero {
-    min-height: 80vh;
+    min-height: 85vh;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 280px;
 }
 
 .hero h1 {
     font-size: 48px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
 .hero h2 {
     color: #38bdf8;
-    font-size: 26px;
+    font-size: 25px;
 }
 
 .hero p {
-    max-width: 700px;
-    margin: 20px 0;
     color: #cbd5e1;
+    margin: 20px 0;
+    max-width: 650px;
+}
+
+.profile-image {
+    width: 250px;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 5px 30px rgba(56,189,248,.2);
 }
 
 .btn {
     display: inline-block;
     background: #0284c7;
     color: white;
-    padding: 12px 25px;
+    padding: 11px 22px;
     border-radius: 6px;
     text-decoration: none;
     margin: 8px 8px 0 0;
@@ -94,20 +122,31 @@ section {
 .section-title {
     font-size: 32px;
     color: #38bdf8;
-    margin-bottom: 25px;
+    margin-bottom: 28px;
+}
+
+.about p {
+    color: #cbd5e1;
+    max-width: 950px;
 }
 
 .card-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
     gap: 20px;
 }
 
 .card {
     background: #17243a;
-    padding: 25px;
-    border-radius: 10px;
+    padding: 24px;
+    border-radius: 12px;
     border: 1px solid #263b55;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
 }
 
 .card h3 {
@@ -115,12 +154,25 @@ section {
     margin-bottom: 12px;
 }
 
-.card p, .about p, li {
-    color: #cbd5e1;
+.card ul {
+    padding-left: 20px;
 }
 
-ul {
-    padding-left: 20px;
+.card li, .card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.contact-details p {
+    margin: 12px 0;
+    color: #cbd5e1;
+    overflow-wrap: anywhere;
+}
+
+.contact-details a {
+    color: #38bdf8;
+    text-decoration: none;
 }
 
 footer {
@@ -130,25 +182,36 @@ footer {
     color: #94a3b8;
 }
 
-@media (max-width: 700px) {
+@media(max-width:700px) {
     header {
-        flex-direction: column;
+        justify-content: center;
         gap: 15px;
     }
 
     nav {
-        display: flex;
-        flex-wrap: wrap;
         justify-content: center;
-        gap: 12px;
     }
 
-    nav a {
-        margin: 0;
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+        align-items: flex-start;
     }
 
     .hero h1 {
         font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .profile-image {
+        width: 190px;
+        height: 220px;
     }
 
     section {
@@ -162,6 +225,7 @@ footer {
 
 <header>
     <div class="logo">Rakesh Bone</div>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -172,106 +236,347 @@ footer {
     </nav>
 </header>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
-    <h1>Hi, I'm Rakesh Bone</h1>
-    <h2>Azure Data Engineer | Snowflake Developer</h2>
-    <p>
-        I have 5+ years of overall IT experience, including
-        4+ years of hands-on experience in Azure Data Engineering,
-        Snowflake and SQL Development. I build scalable ETL/ELT
-        pipelines and reliable data solutions.
-    </p>
-    <div>
-        <a href="#projects" class="btn">View My Projects</a>
-        <a href="#contact" class="btn">Contact Me</a>
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+            <h1>Hi, I'm Rakesh Bone</h1>
+
+            <h2>Azure Data Engineer | Snowflake Developer</h2>
+
+            <p>
+                I have 5+ years of overall IT experience,
+                including 4+ years of hands-on experience
+                in Azure Data Engineering, Snowflake and SQL
+                Development. I specialize in developing
+                scalable ETL/ELT pipelines, data integration
+                and cloud-based data solutions.
+            </p>
+
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <img src="images/profile.jpg"
+             alt="Rakesh Bone"
+             class="profile-image">
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            I am an Azure Data Engineer and Snowflake Developer
+            with experience in designing, developing and
+            maintaining ETL/ELT pipelines. My expertise includes
+            Azure Data Factory, ADLS Gen2, Azure Synapse Analytics,
+            Snowflake, PySpark and SQL. I focus on data integration,
+            incremental loading, data transformation and data
+            warehousing solutions.
+        </p>
     </div>
 </section>
 
-<section id="about" class="about">
-    <h2 class="section-title">About Me</h2>
-    <p>
-        I am an Azure Data Engineer and Snowflake Developer
-        experienced in designing, developing and maintaining
-        data pipelines. My expertise includes Azure Data Factory,
-        ADLS Gen2, Azure Synapse Analytics, Snowflake, PySpark
-        and SQL. I focus on data integration, transformation,
-        incremental loading and data warehousing.
-    </p>
-</section>
+<!-- SKILLS -->
 
 <section id="skills">
-    <h2 class="section-title">Technical Skills</h2>
-    <div class="card-container">
-        <div class="card">
-            <h3>Azure Technologies</h3>
-            <p>ADF, ADLS Gen2, Azure SQL, Synapse Analytics, Logic Apps</p>
-        </div>
-        <div class="card">
-            <h3>Snowflake</h3>
-            <p>Snowflake SQL, Streams, Tasks, Stored Procedures, SCD</p>
-        </div>
-        <div class="card">
-            <h3>Big Data</h3>
-            <p>Python, PySpark, Apache Spark, DataFrames</p>
-        </div>
-        <div class="card">
-            <h3>Database & BI</h3>
-            <p>SQL, MySQL, Power BI, Data Warehousing</p>
-        </div>
-    </div>
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Cloud and Azure Services</h3>
+<ul>
+<li>Microsoft Azure</li>
+<li>Azure Data Factory (ADF)</li>
+<li>Azure Data Lake Storage Gen2</li>
+<li>Azure Blob Storage</li>
+<li>Azure SQL Database</li>
+<li>Azure Databricks</li>
+<li>Azure Synapse Analytics</li>
+<li>Azure Key Vault</li>
+<li>Azure Logic Apps</li>
+<li>Azure Monitor</li>
+<li>Azure Storage Explorer</li>
+<li>Azure Portal</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Snowflake</h3>
+<ul>
+<li>Snowpipe</li>
+<li>Streams and Tasks</li>
+<li>Zero-Copy Cloning</li>
+<li>Storage Integration</li>
+<li>Stages and File Formats</li>
+<li>COPY INTO</li>
+<li>Snowflake SQL</li>
+<li>Virtual Warehouses</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>DBT</h3>
+<ul>
+<li>SCD Type 2</li>
+<li>Snapshots</li>
+<li>Tests</li>
+<li>Jinja</li>
+<li>Macros</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Data Engineering</h3>
+<ul>
+<li>ETL and ELT</li>
+<li>Data Pipelines</li>
+<li>Data Ingestion and Integration</li>
+<li>Data Transformation and Cleansing</li>
+<li>Data Validation</li>
+<li>Batch Processing</li>
+<li>Incremental, Full and Delta Load</li>
+<li>Change Data Capture (CDC)</li>
+<li>SCD Type 1 and Type 2</li>
+<li>Medallion Architecture</li>
+<li>Delta Lake</li>
+<li>Parquet, CSV and JSON</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Database Architecture</h3>
+<ul>
+<li>OLTP</li>
+<li>OLAP</li>
+<li>Transactional Databases</li>
+<li>Analytical Databases</li>
+<li>Operational Data Processing</li>
+<li>Analytical Data Processing</li>
+<li>Data Warehousing</li>
+<li>OLTP-to-OLAP Integration</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>ADF Expertise</h3>
+<ul>
+<li>Copy Data and Lookup</li>
+<li>Get Metadata</li>
+<li>ForEach and If Condition</li>
+<li>Stored Procedure</li>
+<li>Web Activity</li>
+<li>Mapping Data Flows</li>
+<li>Parameterized Pipelines</li>
+<li>Dynamic Content</li>
+<li>Linked Services and Datasets</li>
+<li>Integration Runtime</li>
+<li>Schedule and Event-Based Triggers</li>
+<li>Tumbling Window Triggers</li>
+<li>Monitoring and Error Handling</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>SQL and Databases</h3>
+<ul>
+<li>SQL and T-SQL</li>
+<li>SQL Server and Azure SQL</li>
+<li>Joins and Subqueries</li>
+<li>CTEs and Window Functions</li>
+<li>Aggregations</li>
+<li>Stored Procedures and Views</li>
+<li>Functions and Indexes</li>
+<li>Query Optimization</li>
+<li>Performance Tuning</li>
+<li>Execution Plans</li>
+<li>Data Modelling and Normalization</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Programming and Processing</h3>
+<ul>
+<li>Python</li>
+<li>Apache Spark</li>
+<li>PySpark</li>
+<li>Spark SQL</li>
+<li>Pandas</li>
+<li>Jupyter Notebook</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Data Warehousing and Modelling</h3>
+<ul>
+<li>Data Warehouse Concepts</li>
+<li>Star Schema</li>
+<li>Snowflake Schema</li>
+<li>Fact and Dimension Tables</li>
+<li>Dimensional Modelling</li>
+<li>Data Marts</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>BI and Reporting</h3>
+<ul>
+<li>Power BI</li>
+<li>Power Query</li>
+<li>DAX</li>
+<li>Data Modelling</li>
+<li>Dashboards and Reports</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>DevOps and Tools</h3>
+<ul>
+<li>Git and GitHub</li>
+<li>Azure DevOps</li>
+<li>CI/CD Basics</li>
+<li>Agile and Scrum</li>
+<li>JIRA</li>
+<li>Anaconda</li>
+<li>ADF Studio</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Data Quality</h3>
+<ul>
+<li>Data Quality Checks</li>
+<li>Source-to-Target Reconciliation</li>
+<li>Duplicate Detection</li>
+<li>Data Profiling</li>
+<li>Data Governance Basics</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>SSIS & SSRS</h3>
+<ul>
+<li>ETL Development</li>
+<li>Data Flow and Control Flow</li>
+<li>Data Transformations</li>
+<li>Package Deployment</li>
+<li>Report Development</li>
+<li>Paginated Reports</li>
+<li>Parameterized Reports</li>
+<li>Report Deployment</li>
+</ul>
+</div>
+
+</div>
 </section>
+
+<!-- EXPERIENCE -->
 
 <section id="experience">
-    <h2 class="section-title">Professional Experience</h2>
-    <div class="card">
-        <h3>Azure Data Engineer | Snowflake Developer</h3>
-        <p>Organization: Tata Consultancy Services (TCS)</p>
-        <p>Experience: Add your employment dates</p>
-        <ul>
-            <li>Develop and maintain ETL/ELT pipelines using Azure Data Factory.</li>
-            <li>Implement incremental data loading and data transformations.</li>
-            <li>Work with ADLS Gen2 and Azure Synapse Analytics.</li>
-            <li>Develop Snowflake SQL queries, Streams and Tasks.</li>
-            <li>Perform data validation and troubleshoot pipeline failures.</li>
-        </ul>
-    </div>
+<h2 class="section-title">Professional Experience</h2>
+
+<div class="card">
+<h3>Azure Data Engineer | Snowflake Developer</h3>
+<p><strong>Company:</strong> Tata Consultancy Services (TCS)</p>
+<p><strong>Experience:</strong> 5+ Years Overall IT Experience</p>
+<ul>
+<li>Develop and maintain ETL/ELT pipelines using Azure Data Factory.</li>
+<li>Implement incremental data loading and transformations.</li>
+<li>Work with ADLS Gen2 and Azure Synapse Analytics.</li>
+<li>Develop Snowflake SQL queries, Streams and Tasks.</li>
+<li>Perform data validation and troubleshoot pipeline failures.</li>
+</ul>
+</div>
 </section>
+
+<!-- PROJECTS -->
 
 <section id="projects">
-    <h2 class="section-title">Featured Projects</h2>
-    <div class="card-container">
-        <div class="card">
-            <h3>Azure Data Engineering</h3>
-            <p>End-to-end data integration using ADF, ADLS Gen2,
-            Synapse and Azure SQL Database.</p>
-        </div>
-        <div class="card">
-            <h3>Snowflake Data Warehouse</h3>
-            <p>Data loading, transformation, Streams, Tasks
-            and Slowly Changing Dimensions.</p>
-        </div>
-        <div class="card">
-            <h3>PySpark Data Processing</h3>
-            <p>Data cleansing, joins, aggregations and
-            distributed data processing.</p>
-        </div>
-        <div class="card">
-            <h3>SQL Analytics</h3>
-            <p>Advanced SQL queries, CTEs, joins and
-            window functions.</p>
-        </div>
-    </div>
+<h2 class="section-title">Featured Projects</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Azure Data Engineering</h3>
+<p>
+End-to-end data integration using Azure Data Factory,
+ADLS Gen2, Synapse Analytics and Azure SQL Database.
+</p>
+<p>Technologies: ADF, ADLS, Synapse, SQL, Logic Apps.</p>
+</div>
+
+<div class="card">
+<h3>Snowflake Data Warehouse</h3>
+<p>
+Data loading, transformation, Streams, Tasks,
+Stored Procedures and Slowly Changing Dimensions.
+</p>
+<p>Technologies: Snowflake, SQL, DBT.</p>
+</div>
+
+<div class="card">
+<h3>PySpark Data Processing</h3>
+<p>
+Data cleansing, joins, aggregations, window functions
+and distributed data processing.
+</p>
+<p>Technologies: Python, PySpark, Spark SQL.</p>
+</div>
+
+<div class="card">
+<h3>SQL Analytics</h3>
+<p>
+Advanced SQL queries, CTEs, joins, subqueries,
+window functions and query optimization.
+</p>
+<p>Technologies: SQL, T-SQL, MySQL.</p>
+</div>
+
+</div>
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
-    <h2 class="section-title">Contact Me</h2>
-    <p>Email: YOUR_EMAIL@gmail.com</p>
-    <p>LinkedIn: YOUR_LINKEDIN_URL</p>
-    <p>GitHub: YOUR_GITHUB_URL</p>
+<h2 class="section-title">Contact Me</h2>
+
+<div class="card contact-details">
+
+<h3>Rakesh Bone</h3>
+
+<p><strong>Contact:</strong>
+<a href="tel:+916360054597">+91 6360054597</a></p>
+
+<p><strong>Email:</strong>
+<a href="mailto:rakeshkb2520@gmail.com">
+rakeshkb2520@gmail.com</a></p>
+
+<p><strong>Location:</strong>
+Rajajinagar, Bangalore, Karnataka - 560010</p>
+
+<p><strong>LinkedIn:</strong>
+<a href="YOUR_LINKEDIN_URL" target="_blank">
+Add LinkedIn Profile</a></p>
+
+<p><strong>GitHub:</strong>
+<a href="YOUR_GITHUB_URL" target="_blank">
+Add GitHub Profile</a></p>
+
+</div>
 </section>
 
 <footer>
-    <p>© 2026 Rakesh Bone | Data Engineering Portfolio</p>
+<p>© 2026 Rakesh Bone | Azure Data Engineer Portfolio</p>
 </footer>
 
 </body>
