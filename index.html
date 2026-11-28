@@ -1,1 +1,278 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakesh Bone | Azure Data Engineer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    background: #111c30;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #38bdf8;
+    font-size: 26px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px 0;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 8px 8px 0 0;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #17243a;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #263b55;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p, .about p, li {
+    color: #cbd5e1;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #111c30;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Rakesh Bone</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Hi, I'm Rakesh Bone</h1>
+    <h2>Azure Data Engineer | Snowflake Developer</h2>
+    <p>
+        I have 5+ years of overall IT experience, including
+        4+ years of hands-on experience in Azure Data Engineering,
+        Snowflake and SQL Development. I build scalable ETL/ELT
+        pipelines and reliable data solutions.
+    </p>
+    <div>
+        <a href="#projects" class="btn">View My Projects</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am an Azure Data Engineer and Snowflake Developer
+        experienced in designing, developing and maintaining
+        data pipelines. My expertise includes Azure Data Factory,
+        ADLS Gen2, Azure Synapse Analytics, Snowflake, PySpark
+        and SQL. I focus on data integration, transformation,
+        incremental loading and data warehousing.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Azure Technologies</h3>
+            <p>ADF, ADLS Gen2, Azure SQL, Synapse Analytics, Logic Apps</p>
+        </div>
+        <div class="card">
+            <h3>Snowflake</h3>
+            <p>Snowflake SQL, Streams, Tasks, Stored Procedures, SCD</p>
+        </div>
+        <div class="card">
+            <h3>Big Data</h3>
+            <p>Python, PySpark, Apache Spark, DataFrames</p>
+        </div>
+        <div class="card">
+            <h3>Database & BI</h3>
+            <p>SQL, MySQL, Power BI, Data Warehousing</p>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+    <div class="card">
+        <h3>Azure Data Engineer | Snowflake Developer</h3>
+        <p>Organization: Tata Consultancy Services (TCS)</p>
+        <p>Experience: Add your employment dates</p>
+        <ul>
+            <li>Develop and maintain ETL/ELT pipelines using Azure Data Factory.</li>
+            <li>Implement incremental data loading and data transformations.</li>
+            <li>Work with ADLS Gen2 and Azure Synapse Analytics.</li>
+            <li>Develop Snowflake SQL queries, Streams and Tasks.</li>
+            <li>Perform data validation and troubleshoot pipeline failures.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Azure Data Engineering</h3>
+            <p>End-to-end data integration using ADF, ADLS Gen2,
+            Synapse and Azure SQL Database.</p>
+        </div>
+        <div class="card">
+            <h3>Snowflake Data Warehouse</h3>
+            <p>Data loading, transformation, Streams, Tasks
+            and Slowly Changing Dimensions.</p>
+        </div>
+        <div class="card">
+            <h3>PySpark Data Processing</h3>
+            <p>Data cleansing, joins, aggregations and
+            distributed data processing.</p>
+        </div>
+        <div class="card">
+            <h3>SQL Analytics</h3>
+            <p>Advanced SQL queries, CTEs, joins and
+            window functions.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Email: YOUR_EMAIL@gmail.com</p>
+    <p>LinkedIn: YOUR_LINKEDIN_URL</p>
+    <p>GitHub: YOUR_GITHUB_URL</p>
+</section>
+
+<footer>
+    <p>© 2026 Rakesh Bone | Data Engineering Portfolio</p>
+</footer>
+
+</body>
+</html>
