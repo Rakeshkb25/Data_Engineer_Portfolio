@@ -2,552 +2,847 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rakesh Bone | Azure Data Engineer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+<title>Rakesh Bone | Azure Data Engineer</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f8fc;
-            color: #17233c;
-            line-height: 1.6;
-        }
+<style>
 
-        header {
-            background: #101c35;
-            color: white;
-            padding: 18px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
+/* GENERAL STYLING */
 
-        .logo {
-            font-size: 24px;
-            font-weight: bold;
-            color: #48b4ff;
-        }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 10px;
-            font-size: 14px;
-        }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f8fc;
+    color: #17233c;
+    line-height: 1.7;
+}
 
-        nav a:hover {
-            color: #48b4ff;
-        }
+a {
+    text-decoration: none;
+}
 
-        section {
-            padding: 70px 9%;
-        }
+/* NAVIGATION */
 
-        .hero {
-            min-height: 570px;
-            background: linear-gradient(120deg, #101c35, #173d68);
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 40px;
-            flex-wrap: wrap;
-        }
+header {
+    background: #101c35;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
 
-        .hero-content {
-            flex: 1;
-            min-width: 280px;
-        }
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #48b4ff;
+}
 
-        .hero-content h1 {
-            font-size: 46px;
-            margin: 12px 0;
-        }
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
 
-        .hero-content h2 {
-            color: #48b4ff;
-            font-size: 25px;
-            margin-bottom: 18px;
-        }
+nav a {
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
 
-        .hero-content p {
-            max-width: 620px;
-            color: #e0e9f5;
-            margin-bottom: 25px;
-        }
+nav a:hover {
+    color: #48b4ff;
+}
 
-        .hero-image {
-            width: 280px;
-            height: 320px;
-            object-fit: cover;
-            border-radius: 18px;
-            border: 5px solid #48b4ff;
-            box-shadow: 0 10px 30px #0005;
-        }
+/* HERO SECTION */
 
-        .button {
-            display: inline-block;
-            background: #168ce0;
-            color: white;
-            padding: 12px 23px;
-            border-radius: 6px;
-            text-decoration: none;
-            margin: 6px 8px 6px 0;
-            font-weight: bold;
-        }
+.hero {
+    min-height: 620px;
+    padding: 80px 9%;
+    background: linear-gradient(120deg, #101c35, #173d68);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
 
-        .button:hover {
-            background: #0872bd;
-        }
+.hero-content {
+    flex: 1;
+    min-width: 280px;
+}
 
-        .button-outline {
-            background: transparent;
-            border: 1px solid #48b4ff;
-        }
+.welcome {
+    color: #48b4ff;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
 
-        .section-title {
-            text-align: center;
-            font-size: 32px;
-            margin-bottom: 12px;
-            color: #102344;
-        }
+.hero-content h1 {
+    font-size: 52px;
+    margin: 15px 0;
+}
 
-        .section-subtitle {
-            text-align: center;
-            color: #64748b;
-            margin-bottom: 35px;
-        }
+.hero-content h2 {
+    color: #48b4ff;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
 
-        .about-text {
-            max-width: 900px;
-            margin: auto;
-            text-align: center;
-            font-size: 17px;
-        }
+.hero-content p {
+    max-width: 650px;
+    color: #e0e9f5;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
 
-        .motivation {
-            background: #e5f3ff;
-            text-align: center;
-            padding: 35px 20px;
-            border-left: 5px solid #168ce0;
-            border-radius: 10px;
-            margin-top: 30px;
-            font-size: 21px;
-            font-weight: bold;
-            color: #174b7a;
-        }
+.hero-image {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    border: 5px solid #48b4ff;
+    box-shadow: 0 10px 35px #0006;
+}
 
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 22px;
-        }
+/* BUTTONS */
 
-        .card {
-            background: white;
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 4px 18px #142b4810;
-            border: 1px solid #e4eaf2;
-        }
+.button {
+    display: inline-block;
+    background: #168ce0;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    margin: 7px 8px 7px 0;
+    font-weight: bold;
+    transition: 0.3s;
+}
 
-        .card h3 {
-            color: #0879c9;
-            margin-bottom: 12px;
-        }
+.button:hover {
+    background: #0872bd;
+    transform: translateY(-3px);
+}
 
-        .card p, .card li {
-            color: #526078;
-            font-size: 15px;
-        }
+.button-outline {
+    background: transparent;
+    border: 2px solid #48b4ff;
+}
 
-        .card ul {
-            padding-left: 20px;
-        }
+/* COMMON SECTIONS */
 
-        .tag {
-            display: inline-block;
-            background: #e5f3ff;
-            color: #0868a8;
-            padding: 6px 12px;
-            border-radius: 20px;
-            margin: 5px 3px;
-            font-size: 13px;
-        }
+section {
+    padding: 75px 9%;
+}
 
-        .project-image {
-            width: 100%;
-            height: 190px;
-            object-fit: contain;
-            background: #f0f4f8;
-            border-radius: 8px;
-            margin: 15px 0;
-        }
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 10px;
+    color: #102344;
+}
 
-        .contact {
-            background: #101c35;
-            color: white;
-            text-align: center;
-        }
+.section-subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 40px;
+}
 
-        .contact .section-title {
-            color: white;
-        }
+/* ABOUT SECTION */
 
-        .contact p {
-            margin: 12px 0;
-        }
+.about-text {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+}
 
-        .contact a {
-            color: #48b4ff;
-            text-decoration: none;
-        }
+.motivation {
+    background: #e5f3ff;
+    text-align: center;
+    padding: 35px 20px;
+    border-left: 5px solid #168ce0;
+    border-radius: 10px;
+    margin-top: 35px;
+    font-size: 21px;
+    font-weight: bold;
+    color: #174b7a;
+}
 
-        footer {
-            background: #091326;
-            color: #cbd5e1;
-            text-align: center;
-            padding: 20px;
-            font-size: 14px;
-        }
+/* CARDS */
 
-        @media (max-width: 768px) {
-            header {
-                justify-content: center;
-                gap: 15px;
-            }
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
 
-            nav {
-                text-align: center;
-            }
+.card {
+    background: white;
+    padding: 27px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #142b4812;
+    border: 1px solid #e4eaf2;
+    transition: 0.3s;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 5px;
-            }
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #142b4820;
+}
 
-            .hero {
-                text-align: center;
-                justify-content: center;
-            }
+.card h3 {
+    color: #0879c9;
+    margin-bottom: 14px;
+    font-size: 20px;
+}
 
-            .hero-content h1 {
-                font-size: 35px;
-            }
+.card p,
+.card li {
+    color: #526078;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
 
-            .hero-image {
-                width: 230px;
-                height: 260px;
-            }
+.card ul {
+    padding-left: 20px;
+}
 
-            section {
-                padding: 50px 6%;
-            }
-        }
-    </style>
+/* SKILL TAGS */
+
+.tag {
+    display: inline-block;
+    background: #e5f3ff;
+    color: #0868a8;
+    padding: 6px 13px;
+    border-radius: 20px;
+    margin: 5px 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* PROJECT IMAGES */
+
+.project-image {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #f0f4f8;
+    border-radius: 8px;
+    margin: 15px 0;
+    padding: 5px;
+}
+
+/* PROJECT LINKS */
+
+.project-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #0879c9;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    color: #101c35;
+}
+
+/* EXPERIENCE */
+
+.experience-heading {
+    color: #0879c9;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #101c35;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact p {
+    margin: 12px 0;
+}
+
+.contact a:not(.button) {
+    color: #48b4ff;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    background: #091326;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+        padding: 60px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content h2 {
+        font-size: 21px;
+    }
+
+    .hero-image {
+        width: 230px;
+        height: 270px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+}
+
+</style>
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header>
-        <div class="logo">Rakesh Bone</div>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#own-projects">Own Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<!-- NAVIGATION -->
 
-    <!-- Home -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <p>WELCOME TO MY PORTFOLIO</p>
-            <h1>Hi, I'm Rakesh Bone</h1>
-            <h2>Azure Data Engineer | Snowflake Developer</h2>
+<header>
 
-            <p>
-                I am a Data Engineering professional with 5+ years of IT experience.
-                I work with Azure Data Factory, Azure Databricks, PySpark, SQL and
-                Snowflake to build scalable data pipelines and data solutions.
-            </p>
+    <div class="logo">Rakesh Bone</div>
 
-            <a class="button" href="#projects">Explore My Projects</a>
-            <a class="button button-outline"
-               href="mailto:rakeshkb2520@gmail.com">Contact Me</a>
-        </div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#own-projects">My Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-        <img class="hero-image"
-             src="./images/profile.jpg"
-             alt="Rakesh Bone Profile Photo">
-    </section>
+</header>
 
-    <!-- About -->
-    <section id="about">
-        <h2 class="section-title">About Me</h2>
-        <p class="section-subtitle">A little introduction about my professional journey</p>
 
-        <div class="about-text">
-            <p>
-                I am an Azure Data Engineer and Snowflake Developer with experience
-                in developing data pipelines, data migration, data transformation
-                and reporting solutions. I have worked with enterprise projects
-                involving SQL, Azure services, PySpark and Snowflake.
-            </p>
+<!-- HOME / HERO SECTION -->
 
-            <p style="margin-top:15px;">
-                I enjoy learning new technologies, solving data-related problems
-                and building efficient data engineering solutions.
-            </p>
-        </div>
+<section class="hero" id="home">
 
-        <div class="motivation">
-            "Dream Big, Learn Continuously, and Turn Data into Impact."
-        </div>
-    </section>
+    <div class="hero-content">
 
-    <!-- Skills -->
-    <section id="skills" style="background:#edf4fb;">
-        <h2 class="section-title">Technical Skills</h2>
-        <p class="section-subtitle">Technologies and tools I work with</p>
+        <div class="welcome">WELCOME TO MY PORTFOLIO</div>
 
-        <div class="cards">
-            <div class="card">
-                <h3>Azure Technologies</h3>
-                <span class="tag">Azure Data Factory</span>
-                <span class="tag">Azure Blob Storage</span>
-                <span class="tag">ADLS Gen2</span>
-                <span class="tag">Azure SQL</span>
-                <span class="tag">Azure Databricks</span>
-            </div>
+        <h1>Hi, I'm Rakesh Bone</h1>
 
-            <div class="card">
-                <h3>Data Engineering</h3>
-                <span class="tag">PySpark</span>
-                <span class="tag">Pandas</span>
-                <span class="tag">Spark SQL</span>
-                <span class="tag">ETL</span>
-                <span class="tag">Medallion Architecture</span>
-            </div>
-
-            <div class="card">
-                <h3>Snowflake</h3>
-                <span class="tag">Snowpipe</span>
-                <span class="tag">Streams</span>
-                <span class="tag">Tasks</span>
-                <span class="tag">Time Travel</span>
-                <span class="tag">Data Migration</span>
-            </div>
-
-            <div class="card">
-                <h3>Database & Reporting</h3>
-                <span class="tag">SQL</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">Power BI</span>
-                <span class="tag">SSIS</span>
-                <span class="tag">SSRS</span>
-            </div>
-
-            <div class="card">
-                <h3>Tools</h3>
-                <span class="tag">Git</span>
-                <span class="tag">GitHub</span>
-                <span class="tag">Azure DevOps</span>
-                <span class="tag">Jupyter Notebook</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience">
-        <h2 class="section-title">Professional Experience</h2>
-        <p class="section-subtitle">My career journey and project experience</p>
-
-        <div class="cards">
-            <div class="card">
-                <h3>Tata Consultancy Services (TCS)</h3>
-                <p><strong>Role:</strong> Data Engineer</p>
-                <p><strong>Experience:</strong> 5+ Years</p>
-                <p>
-                    Working on data engineering, ETL development, SQL,
-                    Azure technologies and Snowflake-related activities.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Key Responsibilities</h3>
-                <ul>
-                    <li>Developing and maintaining ETL pipelines.</li>
-                    <li>Building data transformation workflows.</li>
-                    <li>Writing SQL queries and performing data validation.</li>
-                    <li>Working with cloud-based data platforms.</li>
-                    <li>Supporting data migration and reporting requirements.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Professional Projects -->
-    <section id="projects" style="background:#edf4fb;">
-        <h2 class="section-title">Professional Projects</h2>
-        <p class="section-subtitle">Enterprise project experience</p>
-
-        <div class="cards">
-            <div class="card">
-                <h3>Lloyds Banking Group (LBG)</h3>
-                <p><strong>Domain:</strong> Banking and Finance</p>
-                <p><strong>Role:</strong> Data Engineer</p>
-                <p><strong>Technologies:</strong></p>
-                <span class="tag">SQL</span>
-                <span class="tag">Power BI</span>
-                <span class="tag">ETL</span>
-                <span class="tag">Azure</span>
-                <p style="margin-top:12px;">
-                    Worked on data engineering and reporting-related activities,
-                    including SQL and ETL processes.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Barclays</h3>
-                <p><strong>Domain:</strong> Banking and Finance</p>
-                <p><strong>Role:</strong> Data Support / Engineering</p>
-                <p><strong>Technologies:</strong></p>
-                <span class="tag">SQL</span>
-                <span class="tag">ETL</span>
-                <span class="tag">Monitoring</span>
-                <span class="tag">Data Feeds</span>
-                <p style="margin-top:12px;">
-                    Worked on data feed monitoring, operational support,
-                    issue tracking and escalation activities.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Own Projects -->
-    <section id="own-projects">
-        <h2 class="section-title">My Own Data Engineering Projects</h2>
-        <p class="section-subtitle">Hands-on learning and implementation</p>
-
-        <div class="cards">
-            <div class="card">
-                <h3>Project 1: Azure Data Pipeline</h3>
-                <p><strong>Architecture:</strong> Azure Blob Storage to Azure SQL</p>
-
-                <img class="project-image"
-                     src="./images/denis_architecture.png"
-                     alt="Azure Data Pipeline Architecture">
-
-                <p>
-                    Designed an Azure Data Factory pipeline to read data
-                    from Azure Blob Storage, transform the data and load
-                    it into Azure SQL Database.
-                </p>
-
-                <span class="tag">ADF</span>
-                <span class="tag">Azure Blob</span>
-                <span class="tag">Azure SQL</span>
-
-                <p style="margin-top:15px;">
-                    <a href="https://lnkd.in/p/dnmjD9Qr"
-                       target="_blank">View Project on LinkedIn</a>
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Project 2: Azure Cloud Project</h3>
-
-                <img class="project-image"
-                     src="./images/cloud project architecture.png"
-                     alt="Azure Cloud Project Architecture">
-
-                <p>
-                    Implemented a cloud-based data engineering solution
-                    using Azure services and data pipeline concepts.
-                </p>
-
-                <span class="tag">Azure</span>
-                <span class="tag">ADF</span>
-                <span class="tag">Data Engineering</span>
-
-                <p style="margin-top:15px;">
-                    <a href="https://lnkd.in/p/dfd_pbRg"
-                       target="_blank">View Project on LinkedIn</a>
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>Project 3: Snowflake JSON Data Processing</h3>
-
-                <img class="project-image"
-                     src="./images/detailed_architecture.png"
-                     alt="Snowflake Data Processing Architecture">
-
-                <p>
-                    Loaded JSON data into Snowflake VARIANT columns and
-                    used LATERAL FLATTEN to extract and transform
-                    semi-structured data.
-                </p>
-
-                <span class="tag">Snowflake</span>
-                <span class="tag">Snowpipe</span>
-                <span class="tag">JSON</span>
-                <span class="tag">SQL</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="contact" id="contact">
-        <h2 class="section-title">Get In Touch</h2>
-        <p>Thank you for visiting my portfolio. Let's connect!</p>
-
-        <p>Email:
-            <a href="mailto:rakeshkb2520@gmail.com">
-                rakeshkb2520@gmail.com
-            </a>
-        </p>
-
-        <p>Phone: +91 6360054597</p>
-
-        <p>Location: Bangalore, India</p>
+        <h2>Azure Data Engineer | Snowflake Developer</h2>
 
         <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
-               target="_blank">Visit My LinkedIn</a>
+            I am a Data Engineering professional with 5+ years
+            of IT experience. I work with Azure Data Factory,
+            Azure Databricks, PySpark, SQL and Snowflake to
+            build scalable data pipelines and cloud data solutions.
         </p>
 
         <p>
-            GitHub:
-            <a href="https://github.com/Rakeshkb25/Data_Engineer_Portfolio"
-               target="_blank">Visit My GitHub</a>
+            Passionate about transforming raw data into meaningful
+            insights and building efficient data engineering solutions.
         </p>
 
-        <a class="button" href="mailto:rakeshkb2520@gmail.com">
-            Send Me an Email
+        <a class="button" href="#projects">
+            Explore My Projects
         </a>
-    </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Rakesh Bone | Azure Data Engineer | Snowflake Developer</p>
-        <p>Built with HTML and CSS</p>
-    </footer>
+        <a class="button button-outline"
+           href="mailto:rakeshkb2520@gmail.com">
+            Contact Me
+        </a>
+
+    </div>
+
+    <img class="hero-image"
+         src="./images/profile.jpg"
+         alt="Rakesh Bone Profile Photo">
+
+</section>
+
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p class="section-subtitle">
+        A little introduction about my professional journey
+    </p>
+
+    <div class="about-text">
+
+        <p>
+            I am an Azure Data Engineer and Snowflake Developer
+            with experience in developing data pipelines,
+            data migration, data transformation and reporting solutions.
+            I have worked with enterprise projects involving SQL,
+            Azure services, PySpark and Snowflake.
+        </p>
+
+        <p style="margin-top:15px;">
+
+            My technical interests include cloud data engineering,
+            ETL development, data warehousing, big data processing
+            and modern data architecture.
+
+        </p>
+
+        <p style="margin-top:15px;">
+
+            I enjoy learning new technologies, solving data-related
+            problems and continuously improving my technical skills.
+
+        </p>
+
+    </div>
+
+    <div class="motivation">
+
+        "Dream Big, Learn Continuously, and Turn Data into Impact."
+
+    </div>
+
+</section>
+
+
+<!-- TECHNICAL SKILLS -->
+
+<section id="skills" style="background:#edf4fb;">
+
+    <h2 class="section-title">Technical Skills</h2>
+
+    <p class="section-subtitle">
+        Technologies and tools I work with
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Azure Technologies</h3>
+
+            <span class="tag">Azure Data Factory</span>
+            <span class="tag">Azure Blob Storage</span>
+            <span class="tag">ADLS Gen2</span>
+            <span class="tag">Azure SQL</span>
+            <span class="tag">Azure Databricks</span>
+            <span class="tag">Azure DevOps</span>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Data Engineering</h3>
+
+            <span class="tag">PySpark</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Spark SQL</span>
+            <span class="tag">ETL</span>
+            <span class="tag">Medallion Architecture</span>
+            <span class="tag">Data Pipelines</span>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Snowflake</h3>
+
+            <span class="tag">Snowpipe</span>
+            <span class="tag">Streams</span>
+            <span class="tag">Tasks</span>
+            <span class="tag">Time Travel</span>
+            <span class="tag">VARIANT</span>
+            <span class="tag">LATERAL FLATTEN</span>
+            <span class="tag">Data Migration</span>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Database & Reporting</h3>
+
+            <span class="tag">SQL</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">SSIS</span>
+            <span class="tag">SSRS</span>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Tools</h3>
+
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Azure DevOps</span>
+            <span class="tag">Jupyter Notebook</span>
+            <span class="tag">Visual Studio Code</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROFESSIONAL EXPERIENCE -->
+
+<section id="experience">
+
+    <h2 class="section-title">Professional Experience</h2>
+
+    <p class="section-subtitle">
+        My career journey and project experience
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Tata Consultancy Services (TCS)</h3>
+
+            <p><strong>Role:</strong> Data Engineer</p>
+
+            <p><strong>Experience:</strong> 5+ Years</p>
+
+            <p>
+                Working on data engineering, ETL development,
+                SQL, Azure technologies and Snowflake-related activities.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Key Responsibilities</h3>
+
+            <ul>
+
+                <li>Developing and maintaining ETL pipelines.</li>
+
+                <li>Building data transformation workflows.</li>
+
+                <li>Writing SQL queries and performing data validation.</li>
+
+                <li>Working with cloud-based data platforms.</li>
+
+                <li>Supporting data migration and reporting requirements.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROFESSIONAL PROJECTS -->
+
+<section id="projects" style="background:#edf4fb;">
+
+    <h2 class="section-title">Professional Projects</h2>
+
+    <p class="section-subtitle">
+        Enterprise project experience
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Lloyds Banking Group (LBG)</h3>
+
+            <p><strong>Domain:</strong> Banking and Finance</p>
+
+            <p><strong>Role:</strong> Data Engineer</p>
+
+            <p><strong>Technologies:</strong></p>
+
+            <span class="tag">SQL</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">ETL</span>
+            <span class="tag">Azure</span>
+
+            <p style="margin-top:12px;">
+
+                Worked on data engineering and reporting-related
+                activities, including SQL and ETL processes.
+
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Barclays</h3>
+
+            <p><strong>Domain:</strong> Banking and Finance</p>
+
+            <p><strong>Role:</strong> Data Support / Engineering</p>
+
+            <p><strong>Technologies:</strong></p>
+
+            <span class="tag">SQL</span>
+            <span class="tag">ETL</span>
+            <span class="tag">Monitoring</span>
+            <span class="tag">Data Feeds</span>
+
+            <p style="margin-top:12px;">
+
+                Worked on data feed monitoring, operational support,
+                issue tracking and escalation activities.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MY OWN PROJECTS -->
+
+<section id="own-projects">
+
+    <h2 class="section-title">My Own Data Engineering Projects</h2>
+
+    <p class="section-subtitle">
+        Hands-on learning and implementation
+    </p>
+
+    <div class="cards">
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="card">
+
+            <h3>Project 1: Azure Data Pipeline</h3>
+
+            <p>
+                <strong>Architecture:</strong>
+                Azure Blob Storage to Azure SQL
+            </p>
+
+            <img class="project-image"
+                 src="./images/denis_architecture.png"
+                 alt="Azure Data Pipeline Architecture">
+
+            <p>
+
+                Designed an Azure Data Factory pipeline to read
+                data from Azure Blob Storage, transform the data
+                and load it into Azure SQL Database.
+
+            </p>
+
+            <span class="tag">ADF</span>
+            <span class="tag">Azure Blob</span>
+            <span class="tag">Azure SQL</span>
+
+            <p>
+
+                <a class="project-link"
+                   href="https://lnkd.in/p/dnmjD9Qr"
+                   target="_blank">
+                    View Project on LinkedIn →
+                </a>
+
+            </p>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="card">
+
+            <h3>Project 2: Azure Cloud Project</h3>
+
+            <img class="project-image"
+                 src="./images/cloud project architecture.png"
+                 alt="Azure Cloud Project Architecture">
+
+            <p>
+
+                Implemented a cloud-based data engineering solution
+                using Azure services and data pipeline concepts.
+
+            </p>
+
+            <span class="tag">Azure</span>
+            <span class="tag">ADF</span>
+            <span class="tag">Data Engineering</span>
+
+            <p>
+
+                <a class="project-link"
+                   href="https://lnkd.in/p/dfd_pbRg"
+                   target="_blank">
+                    View Project on LinkedIn →
+                </a>
+
+            </p>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="card">
+
+            <h3>Project 3: Snowflake JSON Data Processing</h3>
+
+            <img class="project-image"
+                 src="./images/detailed_architecture.png"
+                 alt="Snowflake Data Processing Architecture">
+
+            <p>
+
+                Loaded JSON data into Snowflake VARIANT columns
+                and used LATERAL FLATTEN to extract and transform
+                semi-structured data.
+
+            </p>
+
+            <span class="tag">Snowflake</span>
+            <span class="tag">Snowpipe</span>
+            <span class="tag">JSON</span>
+            <span class="tag">SQL</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Get In Touch</h2>
+
+    <p>
+        Thank you for visiting my portfolio.
+        Let's connect and explore opportunities!
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:rakeshkb2520@gmail.com">
+            rakeshkb2520@gmail.com
+        </a>
+    </p>
+
+    <p>
+        Phone: +91 6360054597
+    </p>
+
+    <p>
+        Location: Bangalore, India
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
+           target="_blank">
+            Visit My LinkedIn
+        </a>
+    </p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/Rakeshkb25/Data_Engineer_Portfolio"
+           target="_blank">
+            Visit My GitHub
+        </a>
+    </p>
+
+    <br>
+
+    <a class="button" href="mailto:rakeshkb2520@gmail.com">
+        Send Me an Email
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Rakesh Bone |
+        Azure Data Engineer |
+        Snowflake Developer
+    </p>
+
+    <p>
+        Built with HTML and CSS
+    </p>
+
+</footer>
 
 </body>
 </html>
