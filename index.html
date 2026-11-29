@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Rakesh Bone | Azure Data Engineer</title>
 
 <style>
@@ -18,23 +17,20 @@
 body {
     font-family: Arial, sans-serif;
     background: #0b1120;
-    color: #fff;
-    line-height: 1.7;
+    color: #e5e7eb;
+    line-height: 1.6;
 }
 
-/* HEADER */
-
 header {
-    background: #111c30;
+    background: #111827;
     padding: 18px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
     position: sticky;
     top: 0;
-    z-index: 100;
-    border-bottom: 1px solid #263b55;
+    z-index: 1000;
+    border-bottom: 1px solid #243247;
 }
 
 .logo {
@@ -46,88 +42,72 @@ header {
 nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 20px;
 }
 
 nav a {
-    color: white;
+    color: #e5e7eb;
     text-decoration: none;
     font-size: 14px;
-    transition: .3s;
+    transition: 0.3s;
 }
 
 nav a:hover {
     color: #38bdf8;
 }
 
-/* GENERAL SECTIONS */
-
 section {
-    padding: 75px 9%;
+    padding: 85px 8%;
     scroll-margin-top: 75px;
 }
 
 .section-title {
+    text-align: center;
+    color: #38bdf8;
     font-size: 32px;
-    color: #38bdf8;
-    margin-bottom: 28px;
+    margin-bottom: 40px;
 }
 
-.sub-title {
-    font-size: 23px;
-    color: #38bdf8;
-    margin: 30px 0 20px;
-}
-
-/* HOME PAGE */
-
-.hero {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-}
-
-.hero-content {
+.home {
+    min-height: 90vh;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 45px;
     flex-wrap: wrap;
-    width: 100%;
 }
 
-.hero-text {
+.home-content {
     flex: 1;
     min-width: 280px;
 }
 
-.hero h1 {
-    font-size: 48px;
-    margin-bottom: 12px;
+.home-content h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 10px;
 }
 
-.hero h2 {
+.home-content h2 {
     color: #38bdf8;
     font-size: 25px;
+    margin-bottom: 20px;
 }
 
-.hero p {
+.home-content p {
     color: #cbd5e1;
-    margin: 20px 0;
-    max-width: 650px;
+    font-size: 17px;
+    margin-bottom: 25px;
 }
 
-.profile-image {
-    width: 250px;
-    height: 290px;
+.profile-img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
     object-fit: cover;
-    object-position: center;
-    border-radius: 18px;
-    border: 3px solid #38bdf8;
-    box-shadow: 0 5px 30px rgba(56,189,248,.2);
+    border: 5px solid #38bdf8;
+    box-shadow: 0 0 25px #0ea5e9;
 }
-
-/* BUTTONS */
 
 .btn {
     display: inline-block;
@@ -136,8 +116,8 @@ section {
     padding: 11px 22px;
     border-radius: 6px;
     text-decoration: none;
-    margin: 8px 8px 0 0;
-    transition: .3s;
+    margin: 7px 7px 7px 0;
+    transition: 0.3s;
 }
 
 .btn:hover {
@@ -145,46 +125,18 @@ section {
     transform: translateY(-2px);
 }
 
-.linkedin-btn {
-    background: #172033;
-    color: #ffffff;
-    border: 1px solid #475569;
-}
-
-.linkedin-btn:hover {
-    background: #020617;
-    border-color: #64748b;
-    transform: translateY(-2px);
-}
-
-/* ABOUT */
-
-.about p {
-    color: #cbd5e1;
-    max-width: 950px;
-    margin-bottom: 15px;
-}
-
-/* SKILLS */
-
-.card-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 20px;
-}
-
 .card {
-    background: #17243a;
-    padding: 24px;
-    border-radius: 12px;
-    border: 1px solid #263b55;
-    transition: .3s;
-    min-width: 0;
+    background: #111c30;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #26364e;
+    margin-bottom: 20px;
+    transition: 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
     border-color: #38bdf8;
+    transform: translateY(-3px);
 }
 
 .card h3 {
@@ -192,139 +144,58 @@ section {
     margin-bottom: 12px;
 }
 
-.card h4 {
-    color: #38bdf8;
-    margin-top: 20px;
-    margin-bottom: 10px;
-    font-size: 17px;
+.card p, .card li {
+    color: #cbd5e1;
 }
 
 .card ul {
-    padding-left: 20px;
-}
-
-.card li,
-.card p {
-    color: #cbd5e1;
-    font-size: 14px;
-    margin-bottom: 7px;
-}
-
-/* PROJECTS */
-
-.project-card {
-    background: #17243a;
-    padding: 28px;
-    border-radius: 12px;
-    border: 1px solid #263b55;
-    margin-bottom: 25px;
-    transition: .3s;
-}
-
-.project-card:hover {
-    border-color: #38bdf8;
-}
-
-.project-card h3 {
-    color: #38bdf8;
-    margin-bottom: 15px;
-    font-size: 22px;
-}
-
-.project-card h4 {
-    color: #38bdf8;
-    margin-top: 22px;
-    margin-bottom: 10px;
-}
-
-.project-card p {
-    color: #cbd5e1;
-    font-size: 14px;
-    margin-bottom: 8px;
-}
-
-.project-card ul {
     padding-left: 22px;
-    color: #cbd5e1;
 }
 
-.project-card li {
-    font-size: 14px;
-    margin-bottom: 9px;
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.tag {
+    display: inline-block;
+    background: #1e3a5f;
+    color: #7dd3fc;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 5px;
+    font-size: 13px;
 }
 
 .project-image {
     width: 100%;
     height: auto;
-    max-height: 650px;
+    max-height: 480px;
     object-fit: contain;
-    display: block;
-    border-radius: 10px;
-    margin: 18px 0;
-    border: 1px solid #263b55;
-    background: #fff;
-}
-
-.project-link {
-    display: inline-block;
-    color: #38bdf8;
-    text-decoration: none;
-    margin-top: 12px;
-    font-weight: bold;
-    overflow-wrap: anywhere;
-}
-
-.project-link:hover {
-    color: #7dd3fc;
-    text-decoration: underline;
-}
-
-.tech-stack {
     background: #0b1120;
-    padding: 15px;
     border-radius: 8px;
-    margin-top: 10px;
+    margin: 15px 0;
+    border: 1px solid #334155;
 }
 
-.tech-stack p {
-    margin-bottom: 12px;
-}
-
-/* CONTACT */
-
-.contact-details p {
+.contact-info p {
     margin: 12px 0;
-    color: #cbd5e1;
     overflow-wrap: anywhere;
 }
-
-.contact-details a {
-    color: #38bdf8;
-    text-decoration: none;
-}
-
-.contact-details a:hover {
-    color: #7dd3fc;
-}
-
-/* FOOTER */
 
 footer {
     text-align: center;
-    background: #111c30;
-    padding: 25px;
+    background: #111827;
+    padding: 22px;
     color: #94a3b8;
-    border-top: 1px solid #263b55;
+    border-top: 1px solid #243247;
 }
 
-/* MOBILE RESPONSIVE */
-
-@media(max-width:700px) {
-
+@media (max-width: 768px) {
     header {
-        justify-content: center;
+        flex-direction: column;
         gap: 15px;
-        padding: 15px 5%;
     }
 
     nav {
@@ -332,58 +203,22 @@ footer {
         gap: 12px;
     }
 
-    nav a {
-        font-size: 12px;
+    section {
+        padding: 65px 6%;
     }
 
-    .hero {
-        min-height: auto;
-    }
-
-    .hero-content {
-        flex-direction: column-reverse;
-        align-items: center;
+    .home {
         text-align: center;
+        justify-content: center;
     }
 
-    .hero-text {
-        width: 100%;
-    }
-
-    .hero h1 {
+    .home-content h1 {
         font-size: 34px;
     }
 
-    .hero h2 {
-        font-size: 21px;
-    }
-
-    .profile-image {
-        width: 190px;
+    .profile-img {
+        width: 220px;
         height: 220px;
-    }
-
-    section {
-        padding: 55px 7%;
-    }
-
-    .section-title {
-        font-size: 27px;
-    }
-
-    .project-card {
-        padding: 18px;
-    }
-}
-
-@media(max-width:400px) {
-    .hero h1 {
-        font-size: 29px;
-    }
-
-    .btn {
-        padding: 10px 15px;
-        font-size: 13px;
     }
 }
 </style>
@@ -392,9 +227,7 @@ footer {
 <body>
 
 <!-- HEADER -->
-
 <header>
-
     <div class="logo">Rakesh Bone</div>
 
     <nav>
@@ -402,691 +235,359 @@ footer {
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
-        <a href="#projects">Professional Projects</a>
+        <a href="#professional-projects">Professional Projects</a>
         <a href="#own-projects">Own Projects</a>
         <a href="#contact">Contact</a>
     </nav>
-
 </header>
 
-<!-- HOME -->
+<!-- FRONT PAGE / HOME -->
+<section class="home" id="home">
 
-<section class="hero" id="home">
+    <div class="home-content">
+        <h1>Hi, I'm Rakesh Bone</h1>
 
-    <div class="hero-content">
+        <h2>Azure Data Engineer | Snowflake Developer</h2>
 
-        <div class="hero-text">
+        <p>
+            I am an experienced Data Engineer with 5+ years of overall IT experience
+            and 4+ years of hands-on experience in Azure Data Engineering,
+            Snowflake Development and SQL.
+        </p>
 
-            <h1>Hi, I'm Rakesh Bone</h1>
+        <p>
+            Skilled in building scalable ETL/ELT pipelines, cloud data platforms,
+            data transformations, data warehousing and enterprise data solutions.
+        </p>
 
-            <h2>Azure Data Engineer | Snowflake Developer</h2>
+        <a href="#professional-projects" class="btn">View My Projects</a>
 
-            <p>
-                I have 5+ years of overall IT experience,
-                including 4+ years of hands-on experience
-                in Azure Data Engineering, Snowflake and SQL
-                Development. I specialize in developing
-                scalable ETL/ELT pipelines, data integration
-                and cloud-based data solutions.
-            </p>
+        <a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
+           target="_blank" class="btn">LinkedIn Profile</a>
 
-            <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
 
-            <a href="#contact" class="btn">Contact Me</a>
-
-            <a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="btn linkedin-btn">
-               LinkedIn Profile
-            </a>
-
-        </div>
-
-        <img src="./images/profile.Jpg"
-             alt="Rakesh Bone"
-             class="profile-image">
-
+    <div>
+        <img src="./images/profile.jpg"
+             alt="Rakesh Bone Profile"
+             class="profile-img">
     </div>
 
 </section>
 
 <!-- ABOUT -->
-
 <section id="about">
-
     <h2 class="section-title">About Me</h2>
 
-    <div class="about">
-
+    <div class="card">
         <p>
-            I am an Azure Data Engineer and Snowflake Developer
-            with experience in designing, developing and
-            maintaining ETL/ELT pipelines. My expertise includes
-            Azure Data Factory, ADLS Gen2, Azure Synapse Analytics,
-            Snowflake, PySpark and SQL. I focus on data integration,
-            incremental loading, data transformation and data
-            warehousing solutions.
+            I am currently working with Tata Consultancy Services (TCS)
+            as an Azure Data Engineer and Snowflake Developer.
+            I have 5+ years of overall IT experience, including more than
+            4 years of hands-on experience in Azure Data Engineering.
         </p>
 
-    </div>
+        <br>
 
+        <p>
+            My expertise includes developing and maintaining ETL/ELT pipelines
+            using Azure Data Factory, implementing data ingestion and transformation
+            processes, working with Azure Data Lake Storage Gen2, Azure Databricks,
+            PySpark, Snowflake and SQL.
+        </p>
+
+        <br>
+
+        <p>
+            Experienced in incremental data loading, data validation,
+            data quality checks, dimensional modelling, data warehousing
+            and cloud-based data integration solutions.
+        </p>
+    </div>
 </section>
 
 <!-- SKILLS -->
-
 <section id="skills">
-
     <h2 class="section-title">Technical Skills</h2>
 
-    <div class="card-container">
+    <div class="grid">
 
         <div class="card">
-            <h3>Cloud and Azure Services</h3>
-            <ul>
-                <li>Microsoft Azure</li>
-                <li>Azure Data Factory (ADF)</li>
-                <li>Azure Data Lake Storage Gen2</li>
-                <li>Azure Blob Storage</li>
-                <li>Azure SQL Database</li>
-                <li>Azure Databricks</li>
-                <li>Azure Synapse Analytics</li>
-                <li>Azure Key Vault</li>
-                <li>Azure Logic Apps</li>
-                <li>Azure Monitor</li>
-                <li>Azure Storage Explorer</li>
-                <li>Azure Portal</li>
-            </ul>
+            <h3>Azure Technologies</h3>
+            <span class="tag">Azure Data Factory</span>
+            <span class="tag">ADLS Gen2</span>
+            <span class="tag">Azure SQL</span>
+            <span class="tag">Azure Blob Storage</span>
+            <span class="tag">Azure Synapse</span>
+            <span class="tag">Azure Logic Apps</span>
         </div>
 
         <div class="card">
             <h3>Snowflake</h3>
-            <ul>
-                <li>Snowpipe</li>
-                <li>Streams and Tasks</li>
-                <li>Zero-Copy Cloning</li>
-                <li>Storage Integration</li>
-                <li>Stages and File Formats</li>
-                <li>COPY INTO</li>
-                <li>Snowflake SQL</li>
-                <li>Virtual Warehouses</li>
-            </ul>
+            <span class="tag">Snowflake SQL</span>
+            <span class="tag">Streams</span>
+            <span class="tag">Tasks</span>
+            <span class="tag">Time Travel</span>
+            <span class="tag">COPY INTO</span>
+            <span class="tag">RBAC</span>
+            <span class="tag">Secure Views</span>
         </div>
 
         <div class="card">
-            <h3>DBT</h3>
-            <ul>
-                <li>SCD Type 2</li>
-                <li>Snapshots</li>
-                <li>Tests</li>
-                <li>Jinja</li>
-                <li>Macros</li>
-            </ul>
+            <h3>Programming & Big Data</h3>
+            <span class="tag">Python</span>
+            <span class="tag">PySpark</span>
+            <span class="tag">Apache Spark</span>
+            <span class="tag">SQL</span>
+            <span class="tag">DataFrames</span>
         </div>
 
         <div class="card">
             <h3>Data Engineering</h3>
-            <ul>
-                <li>ETL and ELT</li>
-                <li>Data Pipelines</li>
-                <li>Data Ingestion and Integration</li>
-                <li>Data Transformation and Cleansing</li>
-                <li>Data Validation</li>
-                <li>Batch Processing</li>
-                <li>Incremental, Full and Delta Load</li>
-                <li>Change Data Capture (CDC)</li>
-                <li>SCD Type 1 and Type 2</li>
-                <li>Medallion Architecture</li>
-                <li>Delta Lake</li>
-                <li>Parquet, CSV and JSON</li>
-            </ul>
+            <span class="tag">ETL / ELT</span>
+            <span class="tag">Incremental Loading</span>
+            <span class="tag">Data Pipelines</span>
+            <span class="tag">Data Integration</span>
+            <span class="tag">Medallion Architecture</span>
+            <span class="tag">Delta Lake</span>
         </div>
 
         <div class="card">
-            <h3>Database Architecture</h3>
-            <ul>
-                <li>OLTP</li>
-                <li>OLAP</li>
-                <li>Transactional Databases</li>
-                <li>Analytical Databases</li>
-                <li>Operational Data Processing</li>
-                <li>Analytical Data Processing</li>
-                <li>Data Warehousing</li>
-                <li>OLTP-to-OLAP Integration</li>
-            </ul>
+            <h3>Data Modelling & Reporting</h3>
+            <span class="tag">Star Schema</span>
+            <span class="tag">Snowflake Schema</span>
+            <span class="tag">Fact & Dimension</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">Data Warehousing</span>
         </div>
 
         <div class="card">
-            <h3>ADF Expertise</h3>
-            <ul>
-                <li>Copy Data and Lookup</li>
-                <li>Get Metadata</li>
-                <li>ForEach and If Condition</li>
-                <li>Stored Procedure</li>
-                <li>Web Activity</li>
-                <li>Mapping Data Flows</li>
-                <li>Parameterized Pipelines</li>
-                <li>Dynamic Content</li>
-                <li>Linked Services and Datasets</li>
-                <li>Integration Runtime</li>
-                <li>Schedule and Event-Based Triggers</li>
-                <li>Tumbling Window Triggers</li>
-                <li>Monitoring and Error Handling</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>SQL and Databases</h3>
-            <ul>
-                <li>SQL and T-SQL</li>
-                <li>SQL Server and Azure SQL</li>
-                <li>Joins and Subqueries</li>
-                <li>CTEs and Window Functions</li>
-                <li>Aggregations</li>
-                <li>Stored Procedures and Views</li>
-                <li>Functions and Indexes</li>
-                <li>Query Optimization</li>
-                <li>Performance Tuning</li>
-                <li>Execution Plans</li>
-                <li>Data Modelling and Normalization</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>Programming and Processing</h3>
-            <ul>
-                <li>Python</li>
-                <li>Apache Spark</li>
-                <li>PySpark</li>
-                <li>Spark SQL</li>
-                <li>Pandas</li>
-                <li>Jupyter Notebook</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>Data Warehousing and Modelling</h3>
-            <ul>
-                <li>Data Warehouse Concepts</li>
-                <li>Star Schema</li>
-                <li>Snowflake Schema</li>
-                <li>Fact and Dimension Tables</li>
-                <li>Dimensional Modelling</li>
-                <li>Data Marts</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>BI and Reporting</h3>
-            <ul>
-                <li>Power BI</li>
-                <li>Power Query</li>
-                <li>DAX</li>
-                <li>Data Modelling</li>
-                <li>Dashboards and Reports</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>DevOps and Tools</h3>
-            <ul>
-                <li>Git and GitHub</li>
-                <li>Azure DevOps</li>
-                <li>CI/CD Basics</li>
-                <li>Agile and Scrum</li>
-                <li>JIRA</li>
-                <li>Anaconda</li>
-                <li>ADF Studio</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>Data Quality</h3>
-            <ul>
-                <li>Data Quality Checks</li>
-                <li>Source-to-Target Reconciliation</li>
-                <li>Duplicate Detection</li>
-                <li>Data Profiling</li>
-                <li>Data Governance Basics</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h3>SSIS &amp; SSRS</h3>
-            <ul>
-                <li>ETL Development</li>
-                <li>Data Flow and Control Flow</li>
-                <li>Data Transformations</li>
-                <li>Package Deployment</li>
-                <li>Report Development</li>
-                <li>Paginated Reports</li>
-                <li>Parameterized Reports</li>
-                <li>Report Deployment</li>
-            </ul>
+            <h3>Other Technologies</h3>
+            <span class="tag">DBT</span>
+            <span class="tag">Apache Airflow</span>
+            <span class="tag">SSIS</span>
+            <span class="tag">SSRS</span>
+            <span class="tag">Git</span>
+            <span class="tag">Data Quality</span>
         </div>
 
     </div>
-
 </section>
 
-<!-- PROFESSIONAL EXPERIENCE -->
-
+<!-- EXPERIENCE -->
 <section id="experience">
-
     <h2 class="section-title">Professional Experience</h2>
 
     <div class="card">
+        <h3>Tata Consultancy Services (TCS)</h3>
 
-        <h3>Azure Data Engineer | Snowflake Developer</h3>
-
-        <p><strong>Company:</strong> Tata Consultancy Services (TCS)</p>
-
+        <p><strong>Role:</strong> Azure Data Engineer | Snowflake Developer</p>
         <p><strong>Experience:</strong> 5+ Years Overall IT Experience</p>
 
-        <h4>Roles and Responsibilities</h4>
+        <br>
 
         <ul>
-            <li>Develop and maintain ETL/ELT pipelines using Azure Data Factory.</li>
-            <li>Implement incremental data loading and transformation workflows.</li>
-            <li>Work with ADLS Gen2 and Azure Synapse Analytics.</li>
-            <li>Develop Snowflake SQL queries, Streams and Tasks.</li>
-            <li>Perform data validation and troubleshoot pipeline failures.</li>
-            <li>Build scalable data integration and cloud data solutions.</li>
-            <li>Monitor pipeline execution and support production workflows.</li>
+            <li>Developing and maintaining scalable ETL/ELT pipelines using Azure Data Factory.</li>
+            <li>Building parameterized and metadata-driven pipelines for automated data ingestion.</li>
+            <li>Implementing incremental data loading and transformation processes.</li>
+            <li>Working with Azure Data Lake Storage Gen2 and Azure Databricks.</li>
+            <li>Performing data transformations using PySpark and SQL.</li>
+            <li>Developing Snowflake objects, SQL queries, Streams and Tasks.</li>
+            <li>Implementing data validation, reconciliation and quality checks.</li>
+            <li>Supporting data warehouse development and production operations.</li>
         </ul>
-
     </div>
-
 </section>
 
 <!-- PROFESSIONAL PROJECTS -->
-
-<section id="projects">
-
+<section id="professional-projects">
     <h2 class="section-title">Professional Projects</h2>
 
     <!-- PROJECT 1 -->
+    <div class="card">
+        <h3>Project 1: Lloyds Banking Group</h3>
 
-    <div class="project-card">
+        <p><strong>Company:</strong> Tata Consultancy Services (TCS)</p>
+        <p><strong>Role:</strong> Azure Data Engineer | Snowflake Developer</p>
+        <p><strong>Technology Stack:</strong> Azure Data Factory, ADLS Gen2, Databricks, PySpark, Delta Lake, Snowflake, SQL</p>
 
-        <h3>Project 1 – Azure Data Engineering &amp; Snowflake</h3>
+        <br>
 
-        <p><strong>Company:</strong> Tata Consultancy Services (TCS), Bangalore</p>
-        <p><strong>Role:</strong> Snowflake Developer / Azure Data Engineer</p>
-        <p><strong>Client:</strong> Lloyds Banking Group</p>
-
-        <h4>Key Responsibilities</h4>
+        <h3>Roles & Responsibilities</h3>
 
         <ul>
-            <li>Designed scalable ETL/ELT pipelines using Azure Data Factory to automate data ingestion from multiple banking source systems.</li>
-            <li>Built parameterized and metadata-driven ADF pipelines using Copy Data, Lookup, Get Metadata, ForEach and If Condition activities.</li>
-            <li>Implemented batch and incremental loading strategies and Medallion Architecture (Bronze, Silver and Gold) using ADLS Gen2.</li>
-            <li>Developed PySpark applications in Azure Databricks using Spark DataFrames and Spark SQL for data cleansing, joins, aggregations and business transformations.</li>
-            <li>Worked with Delta Lake for incremental processing and data consistency.</li>
-            <li>Developed Snowflake SQL queries, stored procedures and UDFs for banking data transformation.</li>
-            <li>Configured Snowflake stages, file formats and Storage Integration with ADLS Gen2 and implemented COPY INTO.</li>
-            <li>Implemented Snowflake Streams and Tasks for CDC and automated incremental data processing.</li>
-            <li>Performed data quality checks, duplicate detection, schema validation and source-to-target reconciliation.</li>
-            <li>Monitored ADF pipelines, performed root cause analysis and resolved production failures.</li>
-            <li>Developed SSIS packages and SSRS parameterized and paginated reports.</li>
+            <li>Developed and maintained ETL/ELT pipelines using Azure Data Factory.</li>
+            <li>Created parameterized and metadata-driven pipelines for automated data ingestion.</li>
+            <li>Implemented incremental loading strategies to process new and modified records.</li>
+            <li>Worked on Medallion Architecture with Bronze, Silver and Gold layers.</li>
+            <li>Performed data cleansing and transformations using Azure Databricks and PySpark.</li>
+            <li>Worked with Delta Lake for reliable and scalable data processing.</li>
+            <li>Developed Snowflake SQL queries and implemented Streams and Tasks.</li>
+            <li>Loaded data into Snowflake using COPY INTO and external staging.</li>
+            <li>Performed data validation, reconciliation and troubleshooting.</li>
+            <li>Supported SSIS and SSRS-based data integration and reporting processes.</li>
         </ul>
-
-        <h4>Technical Stack</h4>
-
-        <p>
-            Azure Data Factory, ADLS Gen2, Azure Databricks,
-            Azure SQL Database, Azure Synapse Analytics,
-            Snowflake, Snowpipe, Streams, Tasks, COPY INTO,
-            Delta Lake, PySpark, Python, SQL, SSIS, SSRS,
-            DBT, Power BI, Git, Azure DevOps.
-        </p>
-
     </div>
 
     <!-- PROJECT 2 -->
+    <div class="card">
+        <h3>Project 2: Barclays</h3>
 
-    <div class="project-card">
-
-        <h3>Project 2 – Snowflake Data Engineering</h3>
-
-        <p><strong>Company:</strong> Tata Consultancy Services (TCS), Bangalore</p>
+        <p><strong>Company:</strong> Tata Consultancy Services (TCS)</p>
         <p><strong>Role:</strong> Snowflake Developer</p>
-        <p><strong>Client:</strong> Barclays</p>
+        <p><strong>Technology Stack:</strong> Snowflake, SQL, DBT, Apache Airflow, AWS S3, Oracle, Power BI</p>
 
-        <h4>Key Responsibilities</h4>
+        <br>
+
+        <h3>Roles & Responsibilities</h3>
 
         <ul>
-            <li>Designed end-to-end ETL/ELT pipelines using Snowflake, SQL, DBT, Apache Airflow and AWS S3.</li>
-            <li>Developed Oracle-to-Snowflake data migration pipelines using AWS S3, DBT and Apache Airflow.</li>
-            <li>Built ingestion frameworks for Workday HR, Payroll, WFC, GRW and SAP PO source systems.</li>
-            <li>Processed CSV, JSON, Parquet and XML files using Snowflake stages, file formats and COPY INTO.</li>
-            <li>Developed complex SQL queries, views, stored procedures and DBT models across Staging, Integration and Data Mart layers.</li>
-            <li>Implemented DBT tests, data validation, documentation and model dependencies.</li>
-            <li>Automated workflow scheduling, monitoring, alerting and recovery using Apache Airflow DAGs, Python and Shell scripting.</li>
-            <li>Implemented Snowflake security using RBAC, Secure Views, Dynamic Data Masking and Key Pair Authentication.</li>
-            <li>Optimized Snowflake queries and virtual warehouse usage for performance and cost management.</li>
-            <li>Handled production monitoring, incident management, root cause analysis and troubleshooting.</li>
-            <li>Used Git, Jira and ServiceNow for version control, incident tracking and release management.</li>
-            <li>Supported data governance using Collibra and Atlas and delivered datasets for Power BI reporting.</li>
+            <li>Developed and maintained Snowflake SQL queries and database objects.</li>
+            <li>Worked on data migration from Oracle to Snowflake.</li>
+            <li>Developed DBT models for data transformation and modular development.</li>
+            <li>Worked with Apache Airflow for workflow orchestration.</li>
+            <li>Integrated data from AWS S3 and multiple enterprise source systems.</li>
+            <li>Worked with Workday HR/Payroll, WFC, GRW and SAP PO data sources.</li>
+            <li>Implemented RBAC, Secure Views and Dynamic Data Masking.</li>
+            <li>Performed data validation and reconciliation to ensure data accuracy.</li>
+            <li>Worked with data governance and metadata tools such as Collibra and Atlas.</li>
+            <li>Supported reporting and analytics requirements using Power BI.</li>
         </ul>
-
-        <h4>Technical Stack</h4>
-
-        <p>
-            Snowflake, SQL, DBT, Apache Airflow, Python, AWS S3,
-            Streams, Tasks, Stages, File Formats, COPY INTO, RBAC,
-            Secure Views, Dynamic Data Masking, Git, Bash/Shell
-            Scripting, Collibra, Atlas, Jira, ServiceNow, Power BI.
-        </p>
-
     </div>
-
 </section>
 
-<!-- OWN DEVELOPED PROJECTS -->
-
+<!-- OWN PROJECTS -->
 <section id="own-projects">
+    <h2 class="section-title">Personal / Self-Developed Projects</h2>
 
-    <h2 class="section-title">Own Developed Projects</h2>
+    <!-- PROJECT 3 -->
+    <div class="card">
+        <h3>Project 3: Denis Project</h3>
 
-    <!-- PROJECT 3: DENIS PROJECT -->
+        <p><strong>Project Type:</strong> Self-Developed Azure Data Engineering Project</p>
 
-    <div class="project-card">
-
-        <h3>Project 3 – Denis Project</h3>
-
-        <p><strong>Project Category:</strong> Self-Developed Project</p>
-
-        <p><strong>Role:</strong> Azure Data Engineer</p>
-
-        <p><strong>Project Name:</strong> Azure Blob Storage to Azure SQL Database – End-to-End Data Pipeline</p>
-
-        <h4>Project Overview</h4>
-
-        <p>
-            Designed and developed an end-to-end Azure Data Engineering
-            solution to automate data ingestion, transformation and
-            loading from Azure Blob Storage into Azure SQL Database
-            using Azure Data Factory.
+        <p><strong>Technology Stack:</strong>
+            Azure Blob Storage, Azure Data Factory, Mapping Data Flows,
+            Azure SQL Database
         </p>
 
-        <p>
-            The main objective of this project is to build an automated
-            cloud-based ETL pipeline that reads source CSV files,
-            performs data transformations and loads structured data
-            into Azure SQL Database for reporting and analytics.
-        </p>
-
-        <h4>Project Objectives</h4>
-
-        <ul>
-            <li>Automate data movement from Azure Blob Storage to Azure SQL Database.</li>
-            <li>Build reusable and scalable ETL pipelines using Azure Data Factory.</li>
-            <li>Implement data transformation logic using Mapping Data Flows.</li>
-            <li>Convert source data into structured and analytics-ready data.</li>
-            <li>Automate pipeline execution using trigger-based orchestration.</li>
-            <li>Monitor pipeline execution and troubleshoot failures.</li>
-        </ul>
-
-        <h4>Source and Target Architecture</h4>
-
-        <ul>
-            <li><strong>Source:</strong> CSV files stored in Azure Blob Storage.</li>
-            <li><strong>ETL Tool:</strong> Azure Data Factory.</li>
-            <li><strong>Transformation:</strong> Azure Data Factory Mapping Data Flows.</li>
-            <li><strong>Destination:</strong> Azure SQL Database.</li>
-            <li><strong>Orchestration:</strong> Azure Data Factory Pipeline Triggers.</li>
-        </ul>
-
-        <h4>End-to-End Data Flow</h4>
-
-        <div class="tech-stack">
-
-            <p><strong>Step 1 – Source Data</strong></p>
-            <p>
-                CSV files are uploaded and maintained in Azure Blob Storage.
-                These files act as the source for the ETL process.
-            </p>
-
-            <p><strong>Step 2 – Azure Data Factory Integration</strong></p>
-            <p>
-                Configured Azure Data Factory with Linked Services
-                and Datasets to establish connections between
-                Azure Blob Storage and Azure SQL Database.
-            </p>
-
-            <p><strong>Step 3 – Data Transformation</strong></p>
-            <p>
-                Developed Mapping Data Flows to perform column renaming,
-                derived column creation, data type conversions and
-                other transformation operations.
-            </p>
-
-            <p><strong>Step 4 – Pipeline Development</strong></p>
-            <p>
-                Integrated Mapping Data Flows into ADF pipelines
-                to orchestrate the complete ETL workflow.
-            </p>
-
-            <p><strong>Step 5 – Data Loading</strong></p>
-            <p>
-                Loaded transformed and structured data into
-                Azure SQL Database for downstream consumption.
-            </p>
-
-            <p><strong>Step 6 – Automation and Monitoring</strong></p>
-            <p>
-                Configured trigger-based pipeline execution,
-                monitored activity runs and used Data Flow Debug
-                to troubleshoot errors and validate transformations.
-            </p>
-
-        </div>
-
-        <h4>Key Technical Implementations</h4>
-
-        <ul>
-            <li>Created Azure resources including Azure Blob Storage, Azure Data Factory and Azure SQL Database.</li>
-            <li>Configured Linked Services to connect source and destination systems.</li>
-            <li>Created source and sink Datasets for CSV files and Azure SQL tables.</li>
-            <li>Implemented Mapping Data Flows for data transformation and cleansing.</li>
-            <li>Applied column renaming and derived column transformations.</li>
-            <li>Performed data type conversions to ensure consistency between source and target schemas.</li>
-            <li>Integrated Data Flows with ADF pipelines for end-to-end orchestration.</li>
-            <li>Configured trigger-based execution to automate pipeline processing.</li>
-            <li>Used Data Flow Debug and Activity Runs for monitoring, debugging and validation.</li>
-            <li>Handled schema changes and error-row scenarios during data processing.</li>
-        </ul>
-
-        <h4>Business Benefits</h4>
-
-        <ul>
-            <li>Reduced manual data movement through automated pipeline execution.</li>
-            <li>Improved data consistency through transformation and validation.</li>
-            <li>Enabled structured data availability in Azure SQL Database.</li>
-            <li>Improved monitoring and troubleshooting of ETL workflows.</li>
-            <li>Established a reusable foundation for cloud-based data integration.</li>
-        </ul>
-
-        <h4>Technical Stack</h4>
-
-        <div class="tech-stack">
-            <p>
-                Microsoft Azure, Azure Data Factory, Azure Blob Storage,
-                Azure SQL Database, Mapping Data Flows, Linked Services,
-                Datasets, ADF Pipelines, Pipeline Triggers,
-                CSV Files, Data Transformation, Data Validation,
-                Monitoring and Debugging.
-            </p>
-        </div>
-
-        <h4>1. Denis Project – Unified Data Processing Architecture</h4>
+        <br>
 
         <p>
-            High-level architecture illustrating the integration
-            between Azure services and the end-to-end data processing
-            workflow.
+            Developed an end-to-end Azure Data Engineering solution to
+            ingest CSV files from Azure Blob Storage, perform data
+            transformations using Azure Data Factory Mapping Data Flows,
+            and load the processed data into Azure SQL Database.
         </p>
+
+        <br>
+
+        <h3>Architecture</h3>
 
         <img src="./images/denis_architecture.png"
-             alt="Denis Project Unified Data Processing Architecture"
+             alt="Denis Project Architecture"
              class="project-image">
 
-        <h4>2. Detailed Diagrammatic Architecture</h4>
-
-        <p>
-            Detailed architecture diagram representing the data
-            movement, integration components, transformation process
-            and target database flow.
-        </p>
+        <h3>Detailed Architecture</h3>
 
         <img src="./images/detailed_architecture.png"
-             alt="Denis Project Detailed Diagrammatic Architecture"
+             alt="Denis Project Detailed Architecture"
              class="project-image">
 
-        <h4>Project Implementation and LinkedIn Documentation</h4>
+        <h3>Key Responsibilities</h3>
 
-        <p>
-            Explore the Denis Project implementation, architecture,
-            technical highlights and development experience
-            through my LinkedIn project post.
-        </p>
-
-        <a href="https://lnkd.in/p/dnmjD9Qr"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="btn linkedin-btn">
-           View Denis Project on LinkedIn
-        </a>
+        <ul>
+            <li>Configured Azure Blob Storage as the source for CSV files.</li>
+            <li>Developed Azure Data Factory pipelines for automated data ingestion.</li>
+            <li>Implemented Mapping Data Flows for data cleansing and transformation.</li>
+            <li>Performed data validation and transformation before loading.</li>
+            <li>Loaded transformed data into Azure SQL Database.</li>
+            <li>Configured pipeline execution and monitoring.</li>
+            <li>Implemented automated triggers for pipeline execution.</li>
+        </ul>
 
         <br>
 
         <a href="https://lnkd.in/p/dnmjD9Qr"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="project-link">
-           https://lnkd.in/p/dnmjD9Qr
+           target="_blank" class="btn">
+            View Denis Project on LinkedIn
         </a>
-
     </div>
 
-    <!-- PROJECT 4: AZURE CLOUD PROJECT -->
+    <!-- PROJECT 4 -->
+    <div class="card">
+        <h3>Project 4: Azure Cloud Data Engineering Project</h3>
 
-    <div class="project-card">
+        <p><strong>Project Type:</strong> Self-Developed Project</p>
 
-        <h3>Project 4 – Azure Cloud Project</h3>
-
-        <p><strong>Project Category:</strong> Self-Developed Project</p>
-
-        <p><strong>Domain:</strong> Azure Cloud</p>
-
-        <h4>Project Overview</h4>
-
-        <p>
-            This project demonstrates an Azure Cloud architecture
-            solution. The architecture diagram below provides a
-            visual representation of the cloud project design,
-            services and overall workflow.
+        <p><strong>Technology:</strong>
+            Microsoft Azure, Azure Data Factory, Azure Storage and SQL
         </p>
 
-        <h4>Azure Cloud Project Architecture</h4>
+        <br>
 
-        <img src="./images/cloud%20project%20architecture.png"
+        <p>
+            Designed and developed a cloud-based data engineering
+            architecture to demonstrate data ingestion, processing,
+            transformation and storage using Microsoft Azure services.
+        </p>
+
+        <img src="./images/cloud project architecture.png"
              alt="Azure Cloud Project Architecture"
              class="project-image">
 
-        <h4>Project Implementation and LinkedIn Documentation</h4>
-
-        <p>
-            Explore the Azure Cloud Project architecture,
-            implementation details and technical highlights
-            through my LinkedIn project post.
-        </p>
-
         <a href="https://lnkd.in/p/dfd_pbRg"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="btn linkedin-btn">
-           View Azure Cloud Project on LinkedIn
+           target="_blank" class="btn">
+            View Cloud Project on LinkedIn
         </a>
-
-        <br>
-
-        <a href="https://lnkd.in/p/dfd_pbRg"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="project-link">
-           https://lnkd.in/p/dfd_pbRg
-        </a>
-
     </div>
-
 </section>
 
 <!-- CONTACT -->
-
 <section id="contact">
-
     <h2 class="section-title">Contact Me</h2>
 
-    <div class="card contact-details">
+    <div class="card contact-info">
 
-        <h3>Rakesh Bone</h3>
+        <p><strong>Name:</strong> Rakesh Bone</p>
 
-        <p>
-            <strong>Contact:</strong>
-            <a href="tel:+916360054597">
+        <p><strong>Phone:</strong>
+            <a href="tel:+916360054597" style="color:#38bdf8;">
                 +91 6360054597
             </a>
         </p>
 
-        <p>
-            <strong>Email:</strong>
-            <a href="mailto:rakeshkb2520@gmail.com">
+        <p><strong>Email:</strong>
+            <a href="mailto:rakeshkb2520@gmail.com" style="color:#38bdf8;">
                 rakeshkb2520@gmail.com
             </a>
         </p>
 
-        <p>
-            <strong>Location:</strong>
+        <p><strong>Address:</strong>
             Rajajinagar, Bangalore, Karnataka - 560010
         </p>
 
-        <p>
-            <strong>LinkedIn:</strong>
+        <p><strong>LinkedIn:</strong>
             <a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
-               target="_blank"
-               rel="noopener noreferrer">
-                Rakesh Bone – LinkedIn Profile
+               target="_blank" style="color:#38bdf8;">
+                View LinkedIn Profile
             </a>
         </p>
 
-        <p>
-            <strong>GitHub:</strong>
+        <p><strong>GitHub:</strong>
             <a href="https://github.com/Rakeshkb25/Data_Engineer_Portfolio"
-               target="_blank"
-               rel="noopener noreferrer">
-                Data Engineer Portfolio
+               target="_blank" style="color:#38bdf8;">
+                View GitHub Repository
             </a>
         </p>
-
-        <a href="https://www.linkedin.com/in/rakesh-bone-15a28420a"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="btn linkedin-btn">
-           Visit My LinkedIn Profile
-        </a>
 
     </div>
-
 </section>
 
 <!-- FOOTER -->
-
 <footer>
-
     <p>© 2026 Rakesh Bone | Azure Data Engineer Portfolio</p>
-
 </footer>
 
 </body>
